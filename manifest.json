@@ -1,0 +1,65 @@
+{
+  "manifest_version": "1.0",
+  "slug": "agent-tool-call-failure-retry-patterns",
+  "title": "Synthetic Agent Tool-Call Failure Retry Patterns Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-30",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "generate.py",
+    "seed": 202612303,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 2000,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "tool_category",
+    "failure_type",
+    "attempt_count",
+    "timeout_ms",
+    "attempt_time_fraction",
+    "backoff_total_ms",
+    "total_elapsed_ms",
+    "eventual_status",
+    "cost_usd",
+    "synthetic"
+  ],
+  "exclusions": [
+    "No real agents, tools, APIs, failures, or costs",
+    "all rows simulated"
+  ],
+  "files": [
+    {
+      "path": "agent-tool-call-failure-retry-patterns.csv",
+      "sha256": "63396fd4720aad4a179a8f6fd6077120a66903280d6a492853268122ac917e55",
+      "bytes": 154610
+    },
+    {
+      "path": "agent-tool-call-failure-retry-patterns.json",
+      "sha256": "0de025a92ec1c082c61e63aa99719dc974b87445921af7ab8c89ac3576bbb051",
+      "bytes": 600466
+    },
+    {
+      "path": "sample/agent-tool-call-failure-retry-patterns-sample.csv",
+      "sha256": "8d74d4f644f4f39251bdaf40647860781d3b5f738a3eb2ea7942e349d63ffbc3",
+      "bytes": 2124
+    },
+    {
+      "path": "sample/agent-tool-call-failure-retry-patterns-sample.json",
+      "sha256": "4c985f88925599fe9e409468c31cf7fbaa77057e08f4c4519771cee45cc5cdef",
+      "bytes": 7555
+    },
+    {
+      "path": "README.md",
+      "sha256": "98fb5da0162c93985d79d27c8df7789625873f86de438b483d4a2d2252685aed",
+      "bytes": 2580
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
