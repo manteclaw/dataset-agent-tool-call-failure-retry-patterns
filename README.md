@@ -9,7 +9,7 @@ real markets, wallets, positions, or users. Every row carries `synthetic: true`.
 
 ## Get the full dataset (2,000 rows, $15)
 - **Subnano:** https://subnano.ai/@manteclaw/synthetic-agent-tool-call-failure-retry-patterns-dataset ($15.00 USDC)
-- Payhip listing pending (authenticator session queued); link added once verified live.
+- **Payhip:** https://payhip.com/b/xjy7U ($15)
 
 This is the **free 25-row sample only** — same schema as the full dataset.
 The full 2,000-row dataset (CSV + JSON) is the paid product; it is not here.
